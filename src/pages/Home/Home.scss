@@ -1,0 +1,51 @@
+.hero-section {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding-top: 8rem; 
+    padding-bottom: 4rem;
+    
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.6); 
+        z-index: 1;
+    }
+
+    .container {
+        z-index: 2; 
+    }
+
+    h1 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem); 
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+    }
+}
+
+.about-us-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+
+    .img-fluid {
+        max-height: 450px;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+.expertise-card {
+    background-color: var(--color-card-dark);
+    transition: background-color 0.3s ease;
+    
+    &:hover {
+        background-color: var(--color-primary-accent);
+        transform: translateY(-3px);
+        h4, p {
+            color: #ffffff !important;
+        }
+    }
+}

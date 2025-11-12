@@ -1,0 +1,22 @@
+/* src/assets/styles/global.css */
+
+/* 1. Bootstrap Grid System Import करा (Layout ) */
+@import '~bootstrap/dist/css/bootstrap.min.css';
+
+/* 2. Vyomspace Global CSS Variables ) */
+:root {
+    
+    --color-primary-accent: #1E90FF; 
+    --color-background-dark: #0A0A1F; 
+    --color-text-light: #F0F0F0;
+}
+
+/* 3. Base Styles */
+body {
+    background-color: var(--color-background-dark);
+    color: var(--color-text-light);
+    font-family: Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}

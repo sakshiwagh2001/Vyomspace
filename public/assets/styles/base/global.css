@@ -1,0 +1,22 @@
+/* src/assets/styles/global.css */
+
+/* 1. Bootstrap Grid System Import करा (Layout साठी) */
+@import '~bootstrap/dist/css/bootstrap.min.css';
+
+/* 2. Vyomspace Global CSS Variables (Figma मधून) */
+:root {
+    /* तुमच्या स्पेस थीमचे रंग */
+    --color-primary-accent: #1E90FF; /* उदाहरणार्थ: तुमचा मुख्य ॲक्सेंट रंग */
+    --color-background-dark: #0A0A1F; /* गडद थीम */
+    --color-text-light: #F0F0F0;
+}
+
+/* 3. Base Styles */
+body {
+    background-color: var(--color-background-dark);
+    color: var(--color-text-light);
+    font-family: Arial, sans-serif; /* येथे तुमचा Custom Font टाका */
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+}
