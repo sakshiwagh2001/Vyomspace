@@ -3,6 +3,9 @@ import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { navLinks } from '../../data/navData';
 
+const COLOR_YELLOW = '#E19637'; 
+const COLOR_TEXT_LIGHT = '#FFFFFF';
+
 const Header = () => {
     const location = useLocation();
 
@@ -16,15 +19,15 @@ const Header = () => {
     };
 
     const linkStyle = (path) => ({
-        color: 'var(--color-text-light)',
+        // color: 'var(--color-text-light)',
         fontWeight: '500',
         margin: '0 0.5rem',
         position: 'relative',
         transition: 'color 0.3s ease',
         textDecoration: 'none',
-        borderBottom: location.pathname === path ? '2px solid var(--color-primary-accent)' : 'none',
-        color: location.pathname === path ? 'var(--color-primary-accent)' : 'var(--color-text-light)',
-    });
+        borderBottom: location.pathname === path ? `2px solid ${COLOR_YELLOW}` : 'none',
+        color: location.pathname === path ? COLOR_YELLOW : COLOR_TEXT_LIGHT, // डिफॉल्ट White, ॲक्टिव्ह Yellow });
+       });
 
     return (
         <header className="navbar navbar-expand-lg" style={headerStyle}>
@@ -58,9 +61,8 @@ const Header = () => {
                                     className="nav-link text-uppercase py-2" 
                                     to={link.path}
                                     style={linkStyle(link.path)}
-                                    onMouseEnter={(e) => e.target.style.color = 'var(--color-primary-accent)'}
-                                    onMouseLeave={(e) => e.target.style.color = location.pathname === link.path ? 'var(--color-primary-accent)' : 'var(--color-text-light)'}
-                                >
+                                    onMouseEnter={(e) => e.target.style.color = COLOR_YELLOW}
+                                    onMouseLeave={(e) => e.target.style.color = location.pathname === link.path ? COLOR_YELLOW : COLOR_TEXT_LIGHT}                                >
                                     {link.name}
                                 </Link>
                             </li>

@@ -6,7 +6,7 @@ export const programs = [
     {
         id: 'rocket-engine',
         title: 'Rocket Engine',
-        tagline: 'Liquid Propulsion Systems',
+        tagline: 'Advanced propulsion systems for next-gen launch vehicles',
         description: 'Developing next-gen liquid propulsion engines for various launch vehicles. Our focus is on indigenous design, reusability, and enhanced thrust-to-weight ratios.',
         image: '/assets/images/rocketengin.jpg',
         features: ['Indigenous design and manufacturing', 'Advanced cooling systems', 'Real-time health monitoring', 'Full flow staged combustion cycle'],
@@ -20,9 +20,9 @@ export const programs = [
     {
         id: 'space-capsule',
         title: 'Space Capsule',
-        tagline: 'Crew and Cargo Modules',
+        tagline: 'Human-rated capsules for crew and cargo missions',
         description: 'Designing human-rated crew capsules and cargo modules for Low Earth Orbit (LEO) missions, prioritizing astronaut safety and mission flexibility.',
-        image: '/assets/images/program-space-capsule.jpg', // Placeholder for space capsule image
+        image: '/assets/images/program-space-capsule.png', // Placeholder for space capsule image
         features: ['Life support systems', 'Thermal protection shield', 'Automated docking capability', 'Precision landing systems'],
         specs: {
             'Capacity': '4-7 Crew / 3000kg Cargo',
@@ -34,7 +34,7 @@ export const programs = [
     {
         id: 'light-rocket',
         title: 'Light Rocket',
-        tagline: 'Rapid Payload Deployment',
+        tagline: 'Small satellite launch vehicles for rapid deployment',
         description: 'Optimized launch vehicle for rapid payload deployment, dedicated to small satellite constellations and responsive launch requirements.',
         image: '/assets/images/program-light-rocket.jpg', // Placeholder for light rocket image
         features: ['Smart satellite dedicated missions', 'Flexible launch window', 'Multiple deployment options', 'Modular second stage'],
@@ -48,7 +48,7 @@ export const programs = [
     {
         id: 'medium-rocket',
         title: 'Medium Rocket',
-        tagline: 'Heavy Lift Capability',
+        tagline: 'High-capacity launch systems for heavy  payloads',
         description: 'High-capacity launch vehicle for heavy payloads and deep space missions, forming the backbone of Vyomspace’s launch fleet.',
         image: '/assets/images/program-medium-rocket.jpg', // Placeholder for medium rocket image
         features: ['Heavy payload capability', 'Interplanetary mission ready', 'Advanced guidance systems', 'High reliability systems'],
@@ -76,7 +76,7 @@ export const programs = [
     {
         id: 'sea-launch',
         title: 'Sea Launch Platform',
-        tagline: 'Equatorial Launch Access',
+        tagline: 'Mobile ocean-based launch capabilities',
         description: 'Mobile ocean-based launch platform for cost-effective equatorial launches, offering clients optimal orbital trajectories and increased payload mass.',
         image: '/assets/images/program-sea-launch.jpg', // Placeholder for sea launch image
         features: ['Equatorial launch benefits', 'Reduced environmental impact', 'Flexible launch azimuth', 'Mobile operations'],
